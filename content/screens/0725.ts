@@ -2,9 +2,10 @@
 
 import type { ScreenScripts } from '@fq2ts/engine/game';
 import type { Flags, Shared } from '../start.ts';
-import { say, door } from './common.ts';
+// import { say, door } from './common.ts';
 
 const screen: ScreenScripts<Flags, Shared> = {
+    /**
     triggers: {
         D: door(82, 26, 15),
         T: say('{lightcyan}The bed feels hard and very unconfortable...'),
@@ -21,6 +22,7 @@ const screen: ScreenScripts<Flags, Shared> = {
             g.write('{lightcyan}You find a Minigun on the table, and arm yourself with it!');
         },
     },
+    **/
 };
 
 export default screen;
